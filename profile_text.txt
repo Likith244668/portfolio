@@ -1,0 +1,97 @@
+   
+Contact
+9398660240  (Mobile)
+gangisettylikithkalyan@gmai
+l.com
+www.linkedin.com/in/likith-kalyan-
+gangisetty-0aba04266  (LinkedIn)
+Top Skills
+Next.js
+Tailwind CSS
+Cloud Firestore
+Languages
+English  (Professional Working)
+Telugu  (Native or Bilingual)
+Hindi  (Limited Working)Likith Kalyan Gangisetty
+Building CropWings!!
+Hyderabad, Telangana, India
+Summary
+A dedicated and goal-oriented React & React Native Developer with
+professional experience in building scalable mobile applications,
+handling frontend/backend integration, and supporting data-driven
+solutions. Currently working on a React Native mobile application
+project, contributing to both UI/UX and performance optimization
+Holds a degree from Audisankara Institute of Technology, Gudur,
+and passionate about learning and growing through impactful real-
+world development work.
+Experience
+CropWings
+Software Developer
+December 2024 - Present  (1 year 1 month)
+Hyderabad, Telangana, India
+Cropwings is an innovative mobile application designed to revolutionize
+agricultural practices by using drone technology for efficient crop spraying.
+The app streamlines the process of spraying pesticides and fertilizers, making
+farming easier, safer, and more productive for farmers. By automating crop
+management tasks, Cropwings helps reduce manual labor, saves time, and
+ensures even distribution across fields, ultimately improving crop health and
+yield.
+Project Overview
+Mobile App: Expo React Native, React native paper, Figma, UI/UX,Apollo
+client
+Server: .NET Core with HotChocolate 14 (GraphQL)
+Database: Azure SQL with Entity Framework for ORM
+Response Guidelines
+1. Always respond with code examples and minimal explanation.
+2. Always ask for additional clarity if more information is needed to analyze the
+question.
+  Page 1 of 3
+
+=== PAGE BREAK ===
+
+   
+Key Features:
+User-friendly interface for farmers to schedule and monitor drone spraying
+• Real-time tracking of drone operations
+• Automated notifications and updates on spraying tasks
+• Optimized for efficiency and safety in agricultural operations
+Behind Force Tech Solution Private Limited
+Trainee - Software Engineer
+April 2024 - December 2024  (9 months)
+Chennai, Tamil Nadu, India
+Project: BI Reporting & Workflow Support System
+Duration: 8 months
+Technologies: Jaspersoft, MySQL, IT Helpdesk Tools (e.g., Freshdesk), PMS,
+HTML/CSS (Frontend Management)
+Contributed to the development and maintenance of Jaspersoft-based reports
+powered by a MySQL database. Managed helpdesk tickets through tools like
+Freshdesk, resolving user issues related to reporting, data inconsistencies,
+and access rights. Also supported frontend modifications and PMS workflow
+configurations to ensure smooth business operations.
+Responsibilities:
+Developed and maintained Jaspersoft reports for various business units.
+Performed MySQL query writing, optimization, and troubleshooting.
+Handled ticket resolution through IT helpdesk platforms (e.g., Freshdesk).
+Assisted with frontend updates using HTML/CSS for reporting dashboards and
+user views.
+Managed and configured workflow processes in the PMS.
+Collaborated with teams to improve usability and performance of reporting
+tools.
+  Page 2 of 3
+
+=== PAGE BREAK ===
+
+   
+Andhra Pradesh State Skill Development Corporation (APSSDC)
+Web Developer
+August 2022 - September 2022  (2 months)
+Gudur, Andhra Pradesh, India
+Education
+Audisankara Institute of Technology, Gudur
+Bachelor of Technology - BTech, Computer Science And Engineering  · (June
+2019 - May 2023)
+DKM Jr College
+Intermediate, MPC  · (June 2017 - March 2019)
+Govt. Boys High School
+SSC, 10TH  · (June 2016 - March 2017)
+  Page 3 of 3
