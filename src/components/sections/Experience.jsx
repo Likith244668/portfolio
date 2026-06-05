@@ -1,9 +1,14 @@
 import Section, { SectionHeading } from "../ui/Section";
 import Reveal from "../ui/Reveal";
+import AnimatedText from "../ui/AnimatedText";
 import Tag from "../ui/Tag";
 import { experience, education } from "../../data/experience";
 
-const Entry = ({ entry, last, delay }) => (
+// Both CropWings roles are genuinely ongoing, but only the first current entry
+// carries the animated ping — one "live" pulse keeps the accent meaningful.
+const firstCurrentIdx = experience.findIndex((e) => e.current);
+
+const Entry = ({ entry, last, delay, primaryCurrent }) => (
   <Reveal as="article" delay={delay} className="relative flex gap-6 sm:gap-10">
     {/* Timeline spine */}
     <div className="relative flex flex-col items-center pt-1.5">
@@ -12,7 +17,7 @@ const Entry = ({ entry, last, delay }) => (
           entry.current ? "bg-marigold-500" : "bg-bone-600"
         }`}
       >
-        {entry.current && (
+        {entry.current && primaryCurrent && (
           <span className="absolute inset-0 animate-ping rounded-full bg-marigold-500/60" />
         )}
       </span>
@@ -43,7 +48,10 @@ const Entry = ({ entry, last, delay }) => (
         )}
       </div>
 
-      <p className="mt-4 max-w-2xl leading-relaxed text-bone-300">{entry.summary}</p>
+      <AnimatedText
+        text={entry.summary}
+        className="mt-4 max-w-2xl leading-relaxed text-bone-300"
+      />
 
       <ul className="mt-5 space-y-2">
         {entry.highlights.map((h) => (
@@ -79,7 +87,7 @@ const Entry = ({ entry, last, delay }) => (
 
 const Experience = () => (
   <Section id="work">
-    <SectionHeading index="03" label="Work" title="Where I've made an impact." />
+    <SectionHeading index="04" label="Work" title="Where I've made an impact." />
 
     <div className="mt-4">
       {experience.map((entry, i) => (
@@ -88,6 +96,7 @@ const Experience = () => (
           entry={entry}
           delay={i * 0.05}
           last={i === experience.length - 1}
+          primaryCurrent={i === firstCurrentIdx}
         />
       ))}
     </div>

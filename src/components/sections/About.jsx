@@ -1,5 +1,6 @@
 import Section from "../ui/Section";
 import Reveal from "../ui/Reveal";
+import AnimatedText from "../ui/AnimatedText";
 import { profile, stats } from "../../data/site";
 import { education } from "../../data/experience";
 
@@ -46,18 +47,15 @@ const About = () => (
       <div className="lg:col-span-8 lg:pl-8">
         <div className="space-y-6">
           {profile.bio.map((para, i) => (
-            <Reveal
-              as="p"
+            <AnimatedText
               key={i}
-              delay={i * 0.08}
+              text={para}
               className={`text-bone-300 ${
                 i === 0
                   ? "text-xl leading-relaxed text-bone-100 sm:text-2xl [&>strong]:text-bone-50"
                   : "leading-relaxed sm:text-lg"
               }`}
-            >
-              {para}
-            </Reveal>
+            />
           ))}
         </div>
 

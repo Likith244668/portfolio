@@ -9,7 +9,7 @@ const Contact = () => (
       <div className="lg:col-span-7">
         <Reveal>
           <div className="flex items-center gap-3">
-            <span className="font-mono text-xs text-marigold-500">04</span>
+            <span className="font-mono text-xs text-marigold-500">06</span>
             <span className="h-px w-8 bg-line-strong" />
             <span className="font-mono text-[0.7rem] uppercase tracking-[0.22em] text-bone-400">
               Contact

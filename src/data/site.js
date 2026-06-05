@@ -41,7 +41,9 @@ export const nav = [
   { id: "home", label: "Home" },
   { id: "about", label: "About" },
   { id: "skills", label: "Stack" },
+  { id: "system", label: "System" },
   { id: "work", label: "Work" },
+  { id: "case-studies", label: "Cases" },
   { id: "contact", label: "Contact" },
 ];
 

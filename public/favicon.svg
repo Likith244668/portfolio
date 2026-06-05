@@ -1,0 +1,13 @@
+<svg width="100" height="100" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="silver" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7a828d" />
+      <stop offset="1" stop-color="#d8e4ec" />
+    </linearGradient>
+  </defs>
+  <!-- Dark rounded-square canvas to match the #0C0C0C theme -->
+  <rect x="2" y="2" width="96" height="96" rx="22" fill="#0C0C0C" />
+  <rect x="2.75" y="2.75" width="94.5" height="94.5" rx="21.25" fill="none" stroke="#bbccd7" stroke-opacity="0.18" stroke-width="1.5" />
+  <!-- Custom "L" letter in the silver gradient -->
+  <path d="M36 24 h15 v37 h22 v15 h-37 z" fill="url(#silver)" />
+</svg>

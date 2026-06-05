@@ -50,7 +50,7 @@ const Header = () => {
         </button>
 
         {/* Desktop nav */}
-        <nav className="hidden items-center md:flex">
+        <nav className="hidden items-center lg:flex">
           {nav.map((item) => (
             <button
               key={item.id}
@@ -82,7 +82,7 @@ const Header = () => {
           {/* Mobile toggle */}
           <button
             onClick={() => setOpen((v) => !v)}
-            className="relative grid h-9 w-9 place-items-center rounded-md border border-line-strong md:hidden"
+            className="relative grid h-9 w-9 place-items-center rounded-md border border-line-strong lg:hidden"
             aria-label="Toggle menu"
             aria-expanded={open}
           >
@@ -115,7 +115,7 @@ const Header = () => {
             animate={{ opacity: 1, height: "auto" }}
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.35, ease: [0.16, 1, 0.3, 1] }}
-            className="overflow-hidden border-b border-line bg-ink-900/95 backdrop-blur-xl md:hidden"
+            className="overflow-hidden border-b border-line bg-ink-900/95 backdrop-blur-xl lg:hidden"
           >
             <div className="mx-auto flex max-w-6xl flex-col px-6 py-4">
               {nav.map((item) => (

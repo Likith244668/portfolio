@@ -1,5 +1,11 @@
 import { Fragment, useRef, type CSSProperties } from "react";
-import { motion, useScroll, useTransform, type MotionValue } from "motion/react";
+import {
+  motion,
+  useReducedMotion,
+  useScroll,
+  useTransform,
+  type MotionValue,
+} from "motion/react";
 
 type CharProps = {
   char: string;
@@ -24,18 +30,36 @@ type AnimatedTextProps = {
   text: string;
   className?: string;
   style?: CSSProperties;
+  /**
+   * Optional external progress driver (0 → 1). When supplied, the reveal follows
+   * this value instead of scroll position — used by the assistant's typewriter to
+   * reuse the exact same char-fade. When omitted, behaviour is scroll-driven as before.
+   */
+  progress?: MotionValue<number>;
 };
 
 /**
- * Scroll-driven, character-by-character reveal. Words are kept whole (no mid-word
- * line breaks) while each character lights up in sequence as the paragraph passes.
+ * Character-by-character reveal. Words are kept whole (no mid-word line breaks)
+ * while each character lights up in sequence — driven by scroll position by default,
+ * or by an external `progress` MotionValue when provided.
+ * Honors prefers-reduced-motion by rendering plain, fully-visible text.
  */
-const AnimatedText = ({ text, className, style }: AnimatedTextProps) => {
+const AnimatedText = ({ text, className, style, progress }: AnimatedTextProps) => {
   const ref = useRef<HTMLParagraphElement>(null);
+  const reduceMotion = useReducedMotion();
   const { scrollYProgress } = useScroll({
     target: ref,
-    offset: ["start 0.8", "end 0.2"],
+    offset: ["start 0.9", "end 0.4"],
   });
+  const driver = progress ?? scrollYProgress;
+
+  if (reduceMotion) {
+    return (
+      <p ref={ref} className={className} style={style}>
+        {text}
+      </p>
+    );
+  }
 
   const words = text.split(" ");
   const total = text.length;
@@ -56,7 +80,7 @@ const AnimatedText = ({ text, className, style }: AnimatedTextProps) => {
                     key={ci}
                     char={char}
                     range={[index / total, (index + 1) / total]}
-                    progress={scrollYProgress}
+                    progress={driver}
                   />
                 );
               })}
