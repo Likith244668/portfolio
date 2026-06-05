@@ -1,45 +1,28 @@
-import { useState } from 'react';
-import Header from './components/Header';
-import Hero from './components/Hero';
-import About from './components/About';
-import Skills from './components/Skills';
-import Projects from './components/Projects';
-import Contact from './components/Contact';
-import CursorGlow from './components/effects/CursorGlow';
-import ParticleBackground from './components/effects/ParticleBackground';
-import AIAgent from './components/AIAgent';
-import SplashScreen from './components/SplashScreen';
-import CharacterGuide from './components/CharacterGuide';
-import './App.css';
+import ScrollProgress from "./components/effects/ScrollProgress";
+import CursorGlow from "./components/effects/CursorGlow";
+import Header from "./components/layout/Header";
+import Footer from "./components/layout/Footer";
+import Hero from "./components/sections/Hero";
+import About from "./components/sections/About";
+import Skills from "./components/sections/Skills";
+import Experience from "./components/sections/Experience";
+import Contact from "./components/sections/Contact";
 
 function App() {
-  const [showSplash, setShowSplash] = useState(true);
-
-  const handleSplashComplete = () => {
-    setShowSplash(false);
-  };
-
   return (
-    <div className="App">
-      {showSplash && <SplashScreen onComplete={handleSplashComplete} />}
-
-      {!showSplash && (
-        <>
-          <CursorGlow />
-          <ParticleBackground />
-          <CharacterGuide />
-          <Header />
-          <main>
-            <Hero />
-            <About />
-            <Skills />
-            <Projects />
-            <Contact />
-          </main>
-          <AIAgent />
-        </>
-      )}
-    </div>
+    <>
+      <ScrollProgress />
+      <CursorGlow />
+      <Header />
+      <main>
+        <Hero />
+        <About />
+        <Skills />
+        <Experience />
+        <Contact />
+      </main>
+      <Footer />
+    </>
   );
 }
 
