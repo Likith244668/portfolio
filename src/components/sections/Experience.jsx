@@ -59,6 +59,20 @@ const Entry = ({ entry, last, delay }) => (
           <Tag key={t}>{t}</Tag>
         ))}
       </div>
+
+      {entry.link && (
+        <a
+          href={entry.link}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="group mt-6 inline-flex items-center gap-2 font-mono text-[0.72rem] uppercase tracking-[0.14em] text-marigold-400 transition-colors duration-300 hover:text-marigold-300"
+        >
+          Visit site
+          <span className="transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5">
+            &#8599;
+          </span>
+        </a>
+      )}
     </div>
   </Reveal>
 );

@@ -39,6 +39,26 @@ export const experience = [
     ],
   },
   {
+    id: "cropwings-website",
+    title: "CropWings — Official Website",
+    company: "CropWings",
+    location: "Hyderabad, India",
+    role: "Frontend Developer",
+    period: "Feb 2026",
+    current: false,
+    link: "https://www.cropwings.com/",
+    summary:
+      "The official marketing website for CropWings — India's crop-protection services platform — presenting its drone-spraying services, technology, and reach to farmers and partners.",
+    tech: ["React", "Next.js", "Tailwind CSS", "Responsive Design", "SEO"],
+    highlights: [
+      "Built the public-facing CropWings website to showcase the crop-protection platform and its drone-spraying services.",
+      "Translated brand and product messaging into a clean, responsive marketing site that holds up across every breakpoint.",
+      "Developed reusable, content-driven sections for services, technology, and company information.",
+      "Optimised page performance, load speed, and SEO for stronger organic discovery.",
+      "Delivered a consistent, mobile-first experience to drive farmer and partner engagement.",
+    ],
+  },
+  {
     id: "gofytt",
     title: "GoFytt — Fitness Platform",
     company: "Freelance",
@@ -54,6 +74,26 @@ export const experience = [
       "Designed reusable components for media, testimonials, and content blocks.",
       "Refined spacing, alignment, and structure for a cleaner experience.",
       "Shipped a fully responsive build, deployed on Vercel.",
+    ],
+  },
+  {
+    id: "bheemas",
+    title: "Bheemas Indian Kitchen — Restaurant Website",
+    company: "Freelance",
+    location: "Remote",
+    role: "Frontend Developer",
+    period: "Jan 2026",
+    current: false,
+    link: "https://bheemasindiankitchen.com/",
+    summary:
+      "The official website for Bheemas Indian Kitchen — a modern, responsive restaurant site built in React with a clean menu, branding, and services experience.",
+    tech: ["React", "JavaScript", "Responsive Design", "UI/UX"],
+    highlights: [
+      "Built a modern, responsive restaurant website in React with a clean, mobile-first UI.",
+      "Designed structured sections for the menu, branding, and services.",
+      "Implemented reusable components for scalability and consistent layout.",
+      "Optimised performance and mobile responsiveness across devices.",
+      "Focused on intuitive navigation to drive customer engagement.",
     ],
   },
   {
